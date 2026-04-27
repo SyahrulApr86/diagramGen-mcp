@@ -1,0 +1,4 @@
+node_modules/
+generated-diagrams/
+.env
+.DS_Store

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "diagramgen": {
+      "command": "node",
+      "args": ["/home/rules/dev/diagramGen-mcp/dist/index.js"],
+      "env": {
+        "DIAGRAMGEN_OUTPUT_DIR": "/home/rules/dev/diagramGen-mcp/generated-diagrams"
+      }
+    }
+  }
+}
